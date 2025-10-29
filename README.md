@@ -1,5 +1,5 @@
 A beginner-friendly Python project to track personal expenses.
-I created this project as to learn basic python programming concepts and GUI development.
+I created this project to learn basic python programming concepts and GUI development.
 
 
 Developer
